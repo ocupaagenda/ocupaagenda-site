@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OcupaAgenda</title>
+<link rel="artifact-thumbnail" href="img/compartilhar.jpg">
+<meta name="description" content="Plataforma nacional de agendamento de exames ocupacionais. A empresa encaminha o trabalhador para a clínica credenciada e clínica e trabalhador são avisados por WhatsApp e e-mail.">
+<meta property="og:title" content="OcupaAgenda: exames ocupacionais em qualquer cidade do Brasil">
+<meta property="og:description" content="Encaminhe o trabalhador para a clínica credenciada e acompanhe tudo. Avisos por WhatsApp e e-mail.">
+<meta property="og:image" content="https://ocupaagenda.com.br/img/compartilhar.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#173D65">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: claro, confiável, prático — saúde ocupacional para RH, SESMT e clínicas.
+   IDEA: a guia de encaminhamento que conecta empresa, clínica e trabalhador.
+   PICTURE: as fotos da marca (consulta, trabalhadora com o aviso no celular) + ilustrações do produto.
+   COLOUR and TYPE: azul-marinho #173D65 dominante, verde-petróleo #087E83 de apoio, verde #56B7A5 de destaque; Red Hat Display + Red Hat Text.
+   LAYOUT: topo com foto de ponta a ponta, faixas alternadas claro/azul, seções por público, rodapé completo. */
+:root{color-scheme:light dark;--navy:#173D65;--deep:#0B2B57;--petro:#087E83;--green:#56B7A5;
+--bg:light-dark(#FFFFFF,#0A1C33);--soft:light-dark(#EAF0F5,#10284A);--ink:light-dark(#0E2A3F,#E8EEF5);--mut:light-dark(#4A5E73,#A9BCD0);--line:light-dark(#D5E0EA,#21406A);--card:light-dark(#FFFFFF,#12305A);--head:light-dark(#173D65,#FFFFFF)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Red Hat Text',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Red Hat Display',system-ui,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:12px;font:700 17px 'Red Hat Display',sans-serif;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}.btn:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.btn.pri{background:var(--green);color:#0E2A3F}.btn.pri:hover{background:#6CC8B6}
+.btn.sec{border-color:var(--green);color:#fff}.btn.sec:hover{background:rgba(86,183,165,.15)}
+.ico{width:22px;height:22px;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(11,43,87,.92);backdrop-filter:blur(10px);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:24px;min-height:68px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 22px 'Red Hat Display',sans-serif}
+.marca img{width:36px;height:36px;border-radius:9px}
+.marca b{color:var(--green)}
+.nav{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
+.nav a{text-decoration:none;font-weight:600;font-size:15px;color:#D7E3EF;padding:10px 0}
+.nav a:hover{color:#fff}
+.top .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:900px){.nav{display:none}.top .btn{margin-left:auto}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><img src="img/icone.svg" alt=""><span>Ocupa<b>Agenda</b></span></a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#para-quem">Para quem</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#clinicas">Seja credenciada</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn pri" href="https://app.ocupaagenda.com.br">Acessar a plataforma</a>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;background:var(--deep);color:#fff;overflow:hidden;min-height:min(86vh,760px);display:flex;align-items:center}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,43,87,.9) 0,rgba(11,43,87,.55) 34%,rgba(11,43,87,0) 52%)}
+.hero .wrap{position:relative;z-index:1;width:100%;max-width:none;margin:0;padding-block:72px}
+.hero .txt{max-width:460px;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(36px,4.4vw,54px);font-weight:800;letter-spacing:-.5px}
+.hero p{margin:0;font-size:19px;color:#C9D8E8}
+.hero .acoes{display:flex;gap:14px;flex-wrap:wrap}
+@media(max-width:900px){.hero::after,.como::after{display:none}.hero{display:block;min-height:0}.hero>img{position:static;height:300px;object-position:72% center}.hero .wrap{padding-block:36px 48px}}
+</style>
+<section class="hero" id="inicio">
+  <img src="img/topo.webp" alt="Médica conversa com um trabalhador na clínica, com um tablet sobre a mesa" width="1920" height="1078">
+  <div class="wrap">
+    <div class="txt">
+      <h1>Exames ocupacionais em qualquer cidade do Brasil, em um só lugar.</h1>
+      <p>A empresa escolhe a clínica credenciada e encaminha o trabalhador. Clínica e trabalhador recebem o aviso na hora, por WhatsApp e e-mail, e você acompanha tudo até o exame realizado.</p>
+      <div class="acoes">
+        <a class="btn pri" href="https://app.ocupaagenda.com.br">Acessar a plataforma</a>
+        <a class="btn sec" href="https://wa.me/5565992542509"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.5-4.4a8.5 8.5 0 1 1 15.5-4.6z"/></svg>Falar no WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.faixa{background:var(--soft);border-bottom:1px solid var(--line)}
+.faixa .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-block:32px}
+.faixa div{display:flex;gap:14px;align-items:flex-start}
+.faixa svg{width:40px;height:40px;flex:none;color:var(--petro)}
+.faixa b{display:block;font:800 18px 'Red Hat Display',sans-serif;color:var(--head)}
+.faixa span{font-size:15px;color:var(--mut)}
+@media(max-width:800px){.faixa .wrap{grid-template-columns:1fr}}
+</style>
+<section class="faixa" aria-label="Destaques">
+  <div class="wrap">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><p style="margin:0"><b>Clínicas por cidade</b><span>Mais de uma opção credenciada onde o trabalhador está.</span></p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.5-4.4a8.5 8.5 0 1 1 15.5-4.6z"/></svg><p style="margin:0"><b>Avisos automáticos</b><span>Clínica e trabalhador avisados por WhatsApp e e-mail.</span></p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><p style="margin:0"><b>PCMSO e eSocial</b><span>Exames da função com o código da Tabela 27 do eSocial.</span></p></div>
+  </div>
+</section>
+
+<style>
+.como{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.como>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right 30%}
+.como::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,43,87,.92) 0,rgba(11,43,87,.6) 32%,rgba(11,43,87,0) 50%)}
+.como .wrap{position:relative;z-index:1;max-width:none;margin:0;padding-block:clamp(56px,7vw,96px)}
+.como .txt{max-width:450px}
+.como h2{font-size:clamp(30px,3.4vw,44px);font-weight:800;margin-bottom:32px}
+.passos{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:22px;counter-reset:p}
+.passos li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;align-items:start}
+.passos li::before{counter-increment:p;content:counter(p);width:48px;height:48px;border-radius:50%;background:var(--green);color:#0E2A3F;display:grid;place-items:center;font:800 20px 'Red Hat Display',sans-serif}
+.passos b{display:block;font:800 20px 'Red Hat Display',sans-serif}
+.passos span{color:#C9D8E8;font-size:16px}
+@media(max-width:900px){.como>img{position:static;height:280px;object-position:70% 25%}.como .wrap{padding-block:40px 56px}}
+</style>
+<section class="como" id="como-funciona">
+  <img src="img/como-funciona.webp" alt="Trabalhadora de capacete mostra o aviso do exame no celular para a médica da clínica" width="1600" height="1200" loading="lazy">
+  <div class="wrap">
+    <div class="txt">
+      <h2>Do encaminhamento ao exame realizado, tudo conectado.</h2>
+      <ol class="passos">
+        <li><p style="margin:0"><b>A empresa encaminha</b><span>Escolhe a cidade e a clínica, digita a função e os exames do PCMSO entram sozinhos.</span></p></li>
+        <li><p style="margin:0"><b>Todos são avisados</b><span>Clínica e trabalhador recebem por WhatsApp e e-mail a guia com os exames, a data e o caminho no mapa.</span></p></li>
+        <li><p style="margin:0"><b>A clínica atende</b><span>Registra se o exame foi realizado ou se o trabalhador não compareceu.</span></p></li>
+        <li><p style="margin:0"><b>Você acompanha</b><span>Painel do mês, relatório em PDF por cliente e chat entre empresa, clínica e trabalhador.</span></p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<style>
+.publico{padding-block:clamp(56px,7vw,96px)}
+.publico h2,.recursos h2{font-size:clamp(30px,3.4vw,44px);font-weight:800;color:var(--head);max-width:760px}
+.publico .intro,.recursos .intro{color:var(--mut);max-width:640px;margin:14px 0 40px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.cardp{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.cardp img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#EAF0F5;display:block}
+.cardp div{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px}
+.cardp h3{font-size:23px;font-weight:800;color:var(--head)}
+.cardp ul{margin:0;padding-left:18px;color:var(--mut);font-size:16px}
+.cardp li{margin:4px 0}
+@media(max-width:900px){.cards{grid-template-columns:1fr}.cardp img{aspect-ratio:16/10}}
+</style>
+<section class="publico wrap" id="para-quem">
+  <h2>Uma plataforma para quem encaminha, quem atende e quem faz o exame.</h2>
+  <p class="intro">Cada um tem o seu acesso e vê apenas o que é seu. A central OcupaAgenda acompanha tudo e ajuda quando precisar.</p>
+  <div class="cards">
+    <article class="cardp">
+      <img src="img/ilustra-empresas.svg" alt="Ilustração do formulário de encaminhamento com os exames do PCMSO" width="800" height="600" loading="lazy">
+      <div><h3>Empresas</h3><ul>
+        <li>Clínicas credenciadas por cidade em todo o Brasil</li>
+        <li>PCMSO por setor, GHE ou função, com CBO</li>
+        <li>Dashboard do mês e relatório em PDF</li>
+        <li>Cada login vê só os encaminhamentos que fez</li>
+      </ul></div>
+    </article>
+    <article class="cardp">
+      <img src="img/ilustra-clinicas.svg" alt="Ilustração da clínica com a lista de atendimentos de hoje" width="800" height="600" loading="lazy">
+      <div><h3>Clínicas credenciadas</h3><ul>
+        <li>Encaminhamentos chegam por WhatsApp e e-mail</li>
+        <li>Guia com exames e código do eSocial</li>
+        <li>Lista de atendimentos do dia e do mês</li>
+        <li>Registro de realizado ou não compareceu</li>
+      </ul></div>
+    </article>
+    <article class="cardp">
+      <img src="img/ilustra-trabalhador.svg" alt="Ilustração do celular com o aviso do exame e o caminho até a clínica" width="800" height="600" loading="lazy">
+      <div><h3>Trabalhadores</h3><ul>
+        <li>Aviso no WhatsApp com data e exames</li>
+        <li>Localização da clínica no Google Maps</li>
+        <li>Chat com a empresa e a clínica</li>
+        <li>Dados protegidos conforme a LGPD</li>
+      </ul></div>
+    </article>
+  </div>
+</section>
+
+<style>
+.recursos{background:var(--soft);padding-block:clamp(56px,7vw,96px)}
+.grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.rec{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.rec svg{width:32px;height:32px;color:var(--petro)}
+.rec h3{font-size:19px;font-weight:800;color:var(--head)}
+.rec p{margin:0;font-size:15px;color:var(--mut)}
+@media(max-width:900px){.grade{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grade{grid-template-columns:1fr}}
+</style>
+<section class="recursos" id="recursos">
+  <div class="wrap">
+    <h2>Tudo o que o exame ocupacional precisa, sem planilha e sem ligação.</h2>
+    <p class="intro">Recursos pensados para o dia a dia do RH, do SESMT e da recepção da clínica.</p>
+    <div class="grade" id="grade"></div>
+  </div>
+</section>
+
+<style>
+.cred{background:var(--navy);color:#fff}
+.cred .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(56px,7vw,96px)}
+.cred figure{margin:0;border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:var(--deep)}
+.cred figure img{width:100%;height:100%;object-fit:cover;object-position:center 62%;display:block}
+.cred h2{font-size:clamp(30px,3.4vw,44px);font-weight:800}
+.cred p{color:#C9D8E8;margin:18px 0 0}
+.cred ul{margin:22px 0 30px;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
+.cred li{display:flex;gap:12px;align-items:flex-start}
+.cred li svg{flex:none;width:24px;height:24px;color:var(--green);margin-top:2px}
+@media(max-width:800px){.cred .wrap{grid-template-columns:1fr}.cred figure{aspect-ratio:4/3}}
+</style>
+<section class="cred" id="clinicas">
+  <div class="wrap">
+    <figure><img src="img/clinicas.webp" alt="Médica e trabalhador sorriem olhando o aviso no celular" width="1080" height="1922" loading="lazy"></figure>
+    <div>
+      <h2>Sua clínica na rede credenciada OcupaAgenda.</h2>
+      <p>Receba encaminhamentos de empresas de todo o Brasil com os dados completos do trabalhador e os exames definidos, sem retrabalho na recepção.</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Login próprio com os encaminhamentos de hoje e do mês</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Guia pronta para imprimir, com função, CBO e exames</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Atendimento por horário marcado, ordem de chegada ou os dois</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Chat direto com a empresa, o trabalhador e a central</li>
+      </ul>
+      <a class="btn pri" href="https://wa.me/5565992542509?text=Ol%C3%A1!%20Quero%20credenciar%20minha%20cl%C3%ADnica%20na%20OcupaAgenda.">Quero credenciar minha clínica</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.contato{padding-block:clamp(56px,7vw,96px)}
+.contato .box{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.contato h2{font-size:clamp(28px,3vw,40px);font-weight:800;color:var(--head)}
+.contato p{color:var(--mut);margin:12px 0 0}
+.canais{display:flex;flex-direction:column;gap:14px}
+.canal{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:14px;background:var(--soft);text-decoration:none;color:var(--ink);border:1px solid var(--line)}
+.canal:hover{border-color:var(--petro)}
+.canal svg{width:28px;height:28px;color:var(--petro);flex:none}
+.canal b{display:block;font:800 18px 'Red Hat Display',sans-serif;color:var(--head)}
+.canal span{font-size:15px;color:var(--mut);white-space:nowrap}
+@media(max-width:800px){.contato .box{grid-template-columns:1fr}}
+</style>
+<section class="contato wrap" id="contato">
+  <div class="box">
+    <div>
+      <h2>Vamos colocar seus exames ocupacionais em dia?</h2>
+      <p>Fale com a central OcupaAgenda para cadastrar sua empresa, montar o PCMSO na plataforma ou credenciar sua clínica.</p>
+    </div>
+    <div class="canais">
+      <a class="canal" href="https://wa.me/5565992542509"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.5-4.4a8.5 8.5 0 1 1 15.5-4.6z"/></svg><p style="margin:0"><b>WhatsApp</b><span>(65) 99254-2509</span></p></a>
+      <a class="canal" href="https://app.ocupaagenda.com.br"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="m8.5 15 2.3 2.3 4.7-4.8"/></svg><p style="margin:0"><b>Plataforma</b><span>app.ocupaagenda.com.br</span></p></a>
+    </div>
+  </div>
+</section>
+
+<style>
+.rodape{background:var(--deep);color:#C9D8E8;font-size:15px}
+.rodape .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px;padding-block:48px 28px}
+.rodape .marca{color:#fff;margin-bottom:12px}
+.rodape h3{font:800 16px 'Red Hat Display',sans-serif;color:#fff;margin-bottom:10px}
+.rodape ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.rodape a{text-decoration:none}.rodape a:hover{color:#fff;text-decoration:underline}
+.rodape .fim{grid-column:1/-1;border-top:1px solid #21406A;padding-top:20px;font-size:14px}
+@media(max-width:700px){.rodape .wrap{grid-template-columns:1fr}}
+</style>
+<footer class="rodape">
+  <div class="wrap">
+    <div>
+      <a class="marca" href="#inicio"><img src="img/icone.svg" alt=""><span>Ocupa<b>Agenda</b></span></a>
+      <p style="margin:0">Sua saúde ocupacional conectada. Agendamento de exames ocupacionais com clínicas credenciadas em todo o Brasil.</p>
+    </div>
+    <div>
+      <h3>Plataforma</h3>
+      <ul>
+        <li><a href="https://app.ocupaagenda.com.br">Acessar</a></li>
+        <li><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="#clinicas">Credenciar clínica</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Privacidade</h3>
+      <ul>
+        <li><a href="https://app.ocupaagenda.com.br/privacidade">Política de Privacidade</a></li>
+        <li><a href="https://app.ocupaagenda.com.br/termos/empresa">Termos para empresas</a></li>
+        <li><a href="https://app.ocupaagenda.com.br/termos/clinica">Termos para clínicas</a></li>
+      </ul>
+    </div>
+    <p class="fim">© <span id="ano">2026</span> OcupaAgenda. Dados pessoais tratados conforme a LGPD.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const ic = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+  const recursos = [
+    ['<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>', 'PCMSO na plataforma', 'Exames clínicos e complementares por setor, GHE ou GSE e função, preenchidos sozinhos no encaminhamento.'],
+    ['<path d="M4 6h16M4 12h16M4 18h10"/>', 'Tabela 27 do eSocial e CBO', 'Exames com o código oficial do eSocial e a função com o CBO, prontos para a clínica.'],
+    ['<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>', 'Guia com mapa', 'Guia de encaminhamento com a logo da empresa, QR code e localização da clínica no Google Maps.'],
+    ['<path d="M20.5 11.5a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.5-4.4a8.5 8.5 0 1 1 15.5-4.6z"/>', 'Chat em cada encaminhamento', 'Empresa, clínica, trabalhador e central conversam no mesmo lugar, com aviso de mensagem nova.'],
+    ['<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>', 'Dashboard e relatórios', 'Atendimentos, tipos de exame e exames do mês, com relatório em PDF por cliente.'],
+    ['<path d="M12 3 5 6v6c0 4.5 3 7.7 7 9 4-1.3 7-4.5 7-9V6z"/><path d="m9 12 2 2 4-4"/>', 'LGPD desde o primeiro acesso', 'Política de privacidade, termos com aceite registrado e cada login vendo apenas o que é seu.']
+  ];
+  document.getElementById('grade').innerHTML = recursos.map(([d, t, p]) => `<article class="rec">${ic(d)}<h3>${t}</h3><p>${p}</p></article>`).join('');
+  document.getElementById('ano').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
