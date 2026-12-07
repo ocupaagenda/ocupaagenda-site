@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credenciamento de clínicas | OcupaAgenda</title>
+<link rel="artifact-thumbnail" href="img/compartilhar.jpg">
+<meta name="description" content="Faça o pré-cadastro da sua clínica na rede credenciada OcupaAgenda e receba encaminhamentos de exames ocupacionais de empresas de todo o Brasil.">
+<meta property="og:title" content="Credencie sua clínica na OcupaAgenda">
+<meta property="og:description" content="Encaminhe o trabalhador para a clínica credenciada e acompanhe tudo. Avisos por WhatsApp e e-mail.">
+<meta property="og:image" content="https://ocupaagenda.com.br/img/recepcao.webp">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#173D65">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: claro, confiável, prático — saúde ocupacional para RH, SESMT e clínicas.
+   IDEA: a guia de encaminhamento que conecta empresa, clínica e trabalhador.
+   PICTURE: as fotos da marca (consulta, trabalhadora com o aviso no celular) + ilustrações do produto.
+   COLOUR and TYPE: azul-marinho #173D65 dominante, verde-petróleo #087E83 de apoio, verde #56B7A5 de destaque; Red Hat Display + Red Hat Text.
+   LAYOUT: topo com foto de ponta a ponta, faixas alternadas claro/azul, seções por público, rodapé completo. */
+:root{color-scheme:light dark;--navy:#173D65;--deep:#0B2B57;--petro:#087E83;--green:#56B7A5;
+--bg:light-dark(#FFFFFF,#0A1C33);--soft:light-dark(#EAF0F5,#10284A);--ink:light-dark(#0E2A3F,#E8EEF5);--mut:light-dark(#4A5E73,#A9BCD0);--line:light-dark(#D5E0EA,#21406A);--card:light-dark(#FFFFFF,#12305A);--head:light-dark(#173D65,#FFFFFF)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Red Hat Text',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Red Hat Display',system-ui,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:12px;font:700 17px 'Red Hat Display',sans-serif;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}.btn:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.btn.pri{background:var(--green);color:#0E2A3F}.btn.pri:hover{background:#6CC8B6}
+.btn.sec{border-color:var(--green);color:#fff}.btn.sec:hover{background:rgba(86,183,165,.15)}
+.ico{width:22px;height:22px;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(11,43,87,.92);backdrop-filter:blur(10px);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:24px;min-height:68px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 22px 'Red Hat Display',sans-serif}
+.marca img{width:36px;height:36px;border-radius:9px}
+.marca b{color:var(--green)}
+.nav{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
+.nav a{text-decoration:none;font-weight:600;font-size:15px;color:#D7E3EF;padding:10px 0}
+.nav a:hover{color:#fff}
+.top .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:900px){.nav{display:none}.top .btn{margin-left:auto}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="marca" href="/"><img src="img/icone.svg" alt=""><span>Ocupa<b>Agenda</b></span></a>
+    <nav class="nav" aria-label="Seções">
+      <a href="/#como-funciona">Como funciona</a>
+      <a href="/#para-quem">Para quem</a>
+      <a href="/#recursos">Recursos</a>
+      <a href="/credenciamento.html" aria-current="page" style="color:#fff">Seja credenciada</a>
+      <a href="/#contato">Contato</a>
+    </nav>
+    <a class="btn pri" href="https://app.ocupaagenda.com.br">Acessar a plataforma</a>
+  </div>
+</header>
+
+<style>
+.cab{background:var(--navy);color:#fff}
+.cab .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(44px,6vw,80px)}
+.cab figure{margin:0;border-radius:24px;overflow:hidden;aspect-ratio:3/2;background:var(--deep);box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.cab figure img{width:100%;height:100%;object-fit:cover;display:block}
+.cab h1{font-size:clamp(32px,4vw,50px);font-weight:800}
+.cab p{color:#C9D8E8;font-size:19px;margin:16px 0 0}
+.cab ol{margin:28px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px;counter-reset:p}
+.cab li{display:flex;gap:14px;align-items:flex-start;counter-increment:p;color:#E3ECF5}
+.cab li::before{content:counter(p);flex:none;width:34px;height:34px;border-radius:50%;background:var(--green);color:#0E2A3F;font:800 17px 'Red Hat Display',sans-serif;display:grid;place-items:center}
+.form-cred{padding-block:clamp(40px,6vw,80px)}
+.form-cred form{max-width:920px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+fieldset{border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,32px);margin:0;background:var(--card)}
+legend{font:800 20px 'Red Hat Display',sans-serif;color:var(--head);padding:0 8px}
+.campos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px 20px;margin-top:6px}
+.campos .lg{grid-column:1/-1}
+.campo{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+.campo small{font-weight:400;color:var(--mut)}
+input,select,textarea{font:16px 'Red Hat Text',sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;width:100%}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(86,183,165,.45);border-color:var(--petro)}
+.ops{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:6px}
+.op{display:flex;gap:10px;align-items:center;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;font-size:15px}
+.op:has(input:checked){border-color:var(--petro);background:var(--soft)}
+.op input{width:20px;height:20px;accent-color:var(--petro);flex:none}
+.aceite{display:flex;gap:12px;align-items:flex-start;font-size:15px}
+.aceite input{width:22px;height:22px;flex:none;accent-color:var(--petro);margin-top:2px}
+.enviar{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.enviar .btn{border:0;cursor:pointer}
+.msg{border-radius:14px;padding:16px 18px;font-weight:600}
+.msg.err{background:#FDECEC;color:#8A1C1C}
+.msg.ok{background:#E5F5F0;color:#0B5A4A}
+.oculto{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.feito{max-width:640px;margin:0 auto;text-align:center;padding:clamp(28px,4vw,48px);border-radius:24px;background:var(--card);border:1px solid var(--line)}
+.feito svg{width:64px;height:64px;color:var(--green)}
+.feito h2{font-size:32px;font-weight:800;color:var(--head);margin:12px 0}
+.feito p{color:var(--mut)}
+@media(max-width:800px){.cab .wrap{grid-template-columns:1fr}}
+</style>
+<main>
+<section class="cab">
+  <div class="wrap">
+    <div>
+      <h1>Credencie sua clínica na OcupaAgenda</h1>
+      <p>Receba encaminhamentos de exames ocupacionais de empresas de todo o Brasil, com os dados do trabalhador, a função, o CBO e os exames já definidos.</p>
+      <ol>
+        <li>Preencha o pré-cadastro abaixo. Leva uns 5 minutos.</li>
+        <li>A central OcupaAgenda analisa e fala com você pelo WhatsApp ou e-mail.</li>
+        <li>Aprovado o credenciamento, você recebe as boas-vindas e o acesso à plataforma.</li>
+      </ol>
+    </div>
+    <figure><img src="img/recepcao.webp" alt="Recepcionistas sorridentes com uniforme OcupaAgenda no balcão de uma clínica credenciada" width="1400" height="933" fetchpriority="high"></figure>
+  </div>
+</section>
+
+<section class="form-cred wrap">
+  <div id="feito" class="feito" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>
+    <h2>Pré-cadastro enviado!</h2>
+    <p>Obrigado. A central OcupaAgenda vai analisar os dados da sua clínica e entrar em contato pelo WhatsApp ou e-mail informados. Enviamos também uma confirmação para o seu e-mail.</p>
+    <p><a class="btn pri" href="/">Voltar ao site</a></p>
+  </div>
+
+  <form id="form" action="https://app.ocupaagenda.com.br/api/credenciamento" method="post" novalidate>
+    <div id="msg" class="msg" role="alert" hidden></div>
+    <input type="hidden" name="inicio" id="inicio">
+    <div class="oculto" aria-hidden="true"><label>Não preencha<input name="site_web" tabindex="-1" autocomplete="off"></label></div>
+
+    <fieldset>
+      <legend>Clínica</legend>
+      <div class="campos">
+        <label class="campo lg">Nome da clínica *<input name="nome" required maxlength="160" autocomplete="organization"></label>
+        <label class="campo">Razão social<input name="razao_social" maxlength="160"></label>
+        <label class="campo">CNPJ<input name="cnpj" inputmode="numeric" maxlength="18" placeholder="00.000.000/0000-00"></label>
+        <label class="campo">Médico responsável técnico<small>Nome e CRM/UF</small><input name="medico_responsavel" maxlength="160"></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Responsável pelo contato</legend>
+      <div class="campos">
+        <label class="campo">Nome *<input name="responsavel_nome" required maxlength="120" autocomplete="name"></label>
+        <label class="campo">Cargo<input name="responsavel_cargo" maxlength="80" placeholder="Ex.: gerente, recepção"></label>
+        <label class="campo">WhatsApp com DDD *<input name="whatsapp" required inputmode="tel" maxlength="20" autocomplete="tel" placeholder="(65) 99999-9999"></label>
+        <label class="campo">Telefone fixo<input name="telefone" inputmode="tel" maxlength="20"></label>
+        <label class="campo lg">E-mail *<small>Para os avisos de encaminhamento e o acesso à plataforma</small><input name="email" type="email" required maxlength="160" autocomplete="email"></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Endereço de atendimento</legend>
+      <div class="campos">
+        <label class="campo">CEP<input name="cep" inputmode="numeric" maxlength="9" placeholder="00000-000" id="cep"></label>
+        <label class="campo">UF *<select name="uf" required id="uf"><option value="">Selecione</option><option>AC</option><option>AL</option><option>AM</option><option>AP</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MG</option><option>MS</option><option>MT</option><option>PA</option><option>PB</option><option>PE</option><option>PI</option><option>PR</option><option>RJ</option><option>RN</option><option>RO</option><option>RR</option><option>RS</option><option>SC</option><option>SE</option><option>SP</option><option>TO</option></select></label>
+        <label class="campo">Cidade *<input name="cidade" required maxlength="80" id="cidade"></label>
+        <label class="campo">Bairro<input name="bairro" maxlength="80" id="bairro"></label>
+        <label class="campo lg">Endereço (rua e número) *<input name="endereco" required maxlength="200" id="endereco" autocomplete="street-address"></label>
+        <label class="campo lg">Link da clínica no Google Maps<small>No Google Maps, procure a clínica, toque em Compartilhar e cole o link aqui</small><input name="maps_url" type="url" maxlength="500" placeholder="https://maps.app.goo.gl/..."></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Atendimento</legend>
+      <div class="campos">
+        <label class="campo lg">Horário de funcionamento<input name="horario_funcionamento" maxlength="200" placeholder="Ex.: segunda a sexta, 7h às 17h; sábado, 7h às 11h"></label>
+        <label class="campo lg">Forma de atendimento *
+          <select name="modo_atendimento">
+            <option value="ambos">Horário marcado e ordem de chegada</option>
+            <option value="horario">Somente horário marcado</option>
+            <option value="ordem_chegada">Somente ordem de chegada</option>
+          </select></label>
+      </div>
+      <p class="campo" style="margin:22px 0 0">Exames realizados *</p>
+      <div class="ops"><label class="op"><input type="checkbox" name="exames" value="Exame clínico"><span>Exame clínico</span></label><label class="op"><input type="checkbox" name="exames" value="Audiometria"><span>Audiometria</span></label><label class="op"><input type="checkbox" name="exames" value="Acuidade visual"><span>Acuidade visual</span></label><label class="op"><input type="checkbox" name="exames" value="Espirometria"><span>Espirometria</span></label><label class="op"><input type="checkbox" name="exames" value="Eletrocardiograma"><span>Eletrocardiograma</span></label><label class="op"><input type="checkbox" name="exames" value="Eletroencefalograma"><span>Eletroencefalograma</span></label><label class="op"><input type="checkbox" name="exames" value="Raio-X de tórax"><span>Raio-X de tórax</span></label><label class="op"><input type="checkbox" name="exames" value="Hemograma"><span>Hemograma</span></label><label class="op"><input type="checkbox" name="exames" value="Glicemia"><span>Glicemia</span></label><label class="op"><input type="checkbox" name="exames" value="Exame toxicológico"><span>Exame toxicológico</span></label></div>
+      <label class="campo" style="margin-top:16px">Outros exames<small>Separe por vírgula</small><input name="outros_exames" maxlength="500" placeholder="Ex.: Raio-X lombossacra, Gama GT, Parasitológico"></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Mensagem</legend>
+      <label class="campo">Quer contar algo à central?<small>Opcional</small><textarea name="mensagem" rows="4" maxlength="1500"></textarea></label>
+    </fieldset>
+
+    <label class="aceite"><input type="checkbox" name="aceite" value="1" required>
+      <span>Declaro que as informações são verdadeiras e concordo que a OcupaAgenda use estes dados para analisar o credenciamento e entrar em contato, conforme a <a href="https://app.ocupaagenda.com.br/privacidade" target="_blank" rel="noopener">Política de Privacidade</a>.</span></label>
+
+    <div class="enviar">
+      <button class="btn pri" type="submit" id="btn">Enviar pré-cadastro</button>
+      <span style="color:var(--mut);font-size:15px">Dúvidas? <a href="https://wa.me/5565992542509?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20credenciamento%20da%20minha%20cl%C3%ADnica.">Fale com a central no WhatsApp</a></span>
+    </div>
+  </form>
+</section>
+</main>
+
+<style>
+.rodape{background:var(--deep);color:#C9D8E8;font-size:15px}
+.rodape .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px;padding-block:48px 28px}
+.rodape .marca{color:#fff;margin-bottom:12px}
+.rodape h3{font:800 16px 'Red Hat Display',sans-serif;color:#fff;margin-bottom:10px}
+.rodape ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.rodape a{text-decoration:none}.rodape a:hover{color:#fff;text-decoration:underline}
+.rodape .fim{grid-column:1/-1;border-top:1px solid #21406A;padding-top:20px;font-size:14px}
+@media(max-width:700px){.rodape .wrap{grid-template-columns:1fr}}
+</style>
+<footer class="rodape">
+  <div class="wrap">
+    <div>
+      <a class="marca" href="/"><img src="img/icone.svg" alt=""><span>Ocupa<b>Agenda</b></span></a>
+      <p style="margin:0">Sua saúde ocupacional conectada. Agendamento de exames ocupacionais com clínicas credenciadas em todo o Brasil.</p>
+    </div>
+    <div>
+      <h3>Plataforma</h3>
+      <ul>
+        <li><a href="https://app.ocupaagenda.com.br">Acessar</a></li>
+        <li><a href="/#como-funciona">Como funciona</a></li>
+        <li><a href="/credenciamento.html">Credenciar clínica</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Privacidade</h3>
+      <ul>
+        <li><a href="https://app.ocupaagenda.com.br/privacidade">Política de Privacidade</a></li>
+        <li><a href="https://app.ocupaagenda.com.br/termos/empresa">Termos para empresas</a></li>
+        <li><a href="https://app.ocupaagenda.com.br/termos/clinica">Termos para clínicas</a></li>
+      </ul>
+    </div>
+    <p class="fim">© <span id="ano">2026</span> OcupaAgenda. Dados pessoais tratados conforme a LGPD.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const f = document.getElementById('form'), msg = document.getElementById('msg'), btn = document.getElementById('btn');
+  document.getElementById('inicio').value = Date.now();
+  document.getElementById('ano').textContent = new Date().getFullYear();
+  const mostrar = (t, tipo) => { msg.textContent = t; msg.className = 'msg ' + tipo; msg.hidden = false; msg.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
+  const q = new URLSearchParams(location.search);
+  if (q.get('enviado')) { f.hidden = true; document.getElementById('feito').hidden = false; }
+  if (q.get('erro')) mostrar(q.get('erro'), 'err');
+
+  // Máscaras simples
+  const mascara = (el, fn) => el && el.addEventListener('input', () => { el.value = fn(el.value.replace(/\D/g, '')); });
+  mascara(f.cnpj, d => d.slice(0, 14).replace(/^(\d{2})(\d)/, '$1.$2').replace(/^(\d{2})\.(\d{3})(\d)/, '$1.$2.$3').replace(/\.(\d{3})(\d)/, '.$1/$2').replace(/(\d{4})(\d)/, '$1-$2'));
+  mascara(f.cep, d => d.slice(0, 8).replace(/^(\d{5})(\d)/, '$1-$2'));
+  const fone = d => d.slice(0, 11).replace(/^(\d{2})(\d)/, '($1) $2').replace(/(\d)(\d{4})$/, '$1-$2');
+  mascara(f.whatsapp, fone); mascara(f.telefone, fone);
+
+  // CEP: preenche cidade, UF, bairro e rua (ViaCEP)
+  f.cep.addEventListener('blur', async () => {
+    const d = f.cep.value.replace(/\D/g, '');
+    if (d.length !== 8) return;
+    try {
+      const r = await (await fetch(`https://viacep.com.br/ws/${d}/json/`)).json();
+      if (r.erro) return;
+      if (!f.cidade.value) f.cidade.value = r.localidade || '';
+      if (!f.uf.value) f.uf.value = r.uf || '';
+      if (!f.bairro.value) f.bairro.value = r.bairro || '';
+      if (!f.endereco.value && r.logradouro) { f.endereco.value = r.logradouro + ', '; f.endereco.focus(); }
+    } catch {}
+  });
+
+  f.addEventListener('submit', async ev => {
+    ev.preventDefault();
+    msg.hidden = true;
+    const faltando = [];
+    for (const [n, r] of [['nome', 'nome da clínica'], ['responsavel_nome', 'nome do responsável'], ['whatsapp', 'WhatsApp'], ['email', 'e-mail'], ['uf', 'UF'], ['cidade', 'cidade'], ['endereco', 'endereço']])
+      if (!String(f[n].value).trim()) faltando.push(r);
+    if (f.email.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) faltando.push('e-mail válido');
+    if (f.whatsapp.value && f.whatsapp.value.replace(/\D/g, '').length < 10) faltando.push('WhatsApp com DDD');
+    const exames = [...f.querySelectorAll('input[name=exames]:checked')].map(i => i.value);
+    if (!exames.length && !f.outros_exames.value.trim()) faltando.push('pelo menos um exame');
+    if (!f.aceite.checked) faltando.push('o aceite da Política de Privacidade');
+    if (faltando.length) return mostrar('Confira: ' + faltando.join(', ') + '.', 'err');
+    const dados = Object.fromEntries(new FormData(f).entries());
+    dados.exames = exames; dados.aceite = true;
+    btn.disabled = true; btn.textContent = 'Enviando…';
+    try {
+      const r = await fetch(f.action, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(dados) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || !j.ok) throw new Error(j.erro || 'Não foi possível enviar agora. Tente de novo em alguns minutos.');
+      f.hidden = true; document.getElementById('feito').hidden = false; scrollTo({ top: 0, behavior: 'smooth' });
+    } catch (e) {
+      mostrar(e.message === 'Failed to fetch' ? 'Sem conexão com a plataforma. Tente de novo em alguns minutos ou fale com a central pelo WhatsApp.' : e.message, 'err');
+    } finally { btn.disabled = false; btn.textContent = 'Enviar pré-cadastro'; }
+  });
+}
+</script>
+</body>
+</html>
