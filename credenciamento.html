@@ -194,7 +194,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(86,183,165,.45);b
 
     <div class="enviar">
       <button class="btn pri" type="submit" id="btn">Enviar pré-cadastro</button>
-      <span style="color:var(--mut);font-size:15px">Dúvidas? <a href="https://wa.me/5565992542509?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20credenciamento%20da%20minha%20cl%C3%ADnica.">Fale com a central no WhatsApp</a></span>
+      <span style="color:var(--mut);font-size:15px">Dúvidas? <a href="https://wa.me/5565981103992?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20credenciamento%20da%20minha%20cl%C3%ADnica.">Fale com a central no WhatsApp</a> ou escreva para <a href="mailto:credenciamento@ocupaagenda.com.br">credenciamento@ocupaagenda.com.br</a></span>
     </div>
   </form>
 </section>
@@ -202,13 +202,14 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(86,183,165,.45);b
 
 <style>
 .rodape{background:var(--deep);color:#C9D8E8;font-size:15px}
-.rodape .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px;padding-block:48px 28px}
+.rodape .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.7fr) minmax(0,1.25fr) minmax(0,1.15fr);gap:32px;padding-block:48px 28px}
 .rodape .marca{color:#fff;margin-bottom:12px}
 .rodape h3{font:800 16px 'Red Hat Display',sans-serif;color:#fff;margin-bottom:10px}
 .rodape ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 .rodape a{text-decoration:none}.rodape a:hover{color:#fff;text-decoration:underline}
 .rodape .fim{grid-column:1/-1;border-top:1px solid #21406A;padding-top:20px;font-size:14px}
-@media(max-width:700px){.rodape .wrap{grid-template-columns:1fr}}
+@media(max-width:900px){.rodape .wrap{grid-template-columns:1fr 1fr}}@media(max-width:600px){.rodape .wrap{grid-template-columns:1fr}}
+.rodape li a{overflow-wrap:break-word}.rodape .nw{white-space:nowrap}
 </style>
 <footer class="rodape">
   <div class="wrap">
@@ -225,11 +226,21 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(86,183,165,.45);b
       </ul>
     </div>
     <div>
+      <h3>Contato</h3>
+      <ul>
+        <li><a href="https://wa.me/5565981103992">WhatsApp comercial<br><span class="nw">(65) 98110-3992</span></a></li>
+        <li><a href="mailto:contato@ocupaagenda.com.br">contato@ocupaagenda.com.br</a></li>
+        <li><a href="mailto:comercial@ocupaagenda.com.br">comercial@ocupaagenda.com.br</a></li>
+        <li><a href="mailto:credenciamento@ocupaagenda.com.br">credenciamento@ocupaagenda.com.br</a></li>
+      </ul>
+    </div>
+    <div>
       <h3>Privacidade</h3>
       <ul>
         <li><a href="https://app.ocupaagenda.com.br/privacidade">Política de Privacidade</a></li>
         <li><a href="https://app.ocupaagenda.com.br/termos/empresa">Termos para empresas</a></li>
         <li><a href="https://app.ocupaagenda.com.br/termos/clinica">Termos para clínicas</a></li>
+        <li><a href="mailto:privacidade@ocupaagenda.com.br">Encarregado de dados (LGPD)<br>privacidade@ocupaagenda.com.br</a></li>
       </ul>
     </div>
     <p class="fim">© <span id="ano">2026</span> OcupaAgenda. Dados pessoais tratados conforme a LGPD.</p>
