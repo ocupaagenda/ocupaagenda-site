@@ -92,6 +92,11 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(86,183,165,.45);b
 .op{display:flex;gap:10px;align-items:center;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;font-size:15px}
 .op:has(input:checked){border-color:var(--petro);background:var(--soft)}
 .op input{width:20px;height:20px;accent-color:var(--petro);flex:none}
+.destaque{background:#FFF7E0;border:1.5px solid #E9B949;color:#5B4100;border-radius:14px;padding:14px 16px;font-size:15px;line-height:1.5;margin:6px 0 18px}
+.precos{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.rs{position:relative;display:block}
+.rs::before{content:'R$';position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--mut);font-weight:600;pointer-events:none}
+.rs input{padding-left:44px;text-align:right}
 .aceite{display:flex;gap:12px;align-items:flex-start;font-size:15px}
 .aceite input{width:22px;height:22px;flex:none;accent-color:var(--petro);margin-top:2px}
 .enviar{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
@@ -114,8 +119,9 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(86,183,165,.45);b
       <p>Receba encaminhamentos de exames ocupacionais de empresas de todo o Brasil, com os dados do trabalhador, a função, o CBO e os exames já definidos.</p>
       <ol>
         <li>Preencha o pré-cadastro abaixo. Leva uns 5 minutos.</li>
+        <li>Informe os valores dos exames: eles entram no contrato de parceria com a EPJ.</li>
         <li>A central OcupaAgenda analisa e fala com você pelo WhatsApp ou e-mail.</li>
-        <li>Aprovado o credenciamento, você recebe as boas-vindas e o acesso à plataforma.</li>
+        <li>Aprovado o credenciamento, você recebe as boas-vindas, o acesso à plataforma e o contrato de parceria no seu e-mail, para assinar eletronicamente pela Clicksign.</li>
       </ol>
     </div>
     <figure><img src="img/recepcao.webp" alt="Recepcionistas sorridentes com uniforme OcupaAgenda no balcão de uma clínica credenciada" width="1400" height="933" fetchpriority="high"></figure>
@@ -139,20 +145,20 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(86,183,165,.45);b
       <legend>Clínica</legend>
       <div class="campos">
         <label class="campo lg">Nome da clínica *<input name="nome" required maxlength="160" autocomplete="organization"></label>
-        <label class="campo">Razão social<input name="razao_social" maxlength="160"></label>
-        <label class="campo">CNPJ<input name="cnpj" inputmode="numeric" maxlength="18" placeholder="00.000.000/0000-00"></label>
+        <label class="campo">Razão social *<input name="razao_social" required maxlength="160"></label>
+        <label class="campo">CNPJ *<input name="cnpj" required inputmode="numeric" maxlength="18" placeholder="00.000.000/0000-00"></label>
         <label class="campo">Médico responsável técnico<small>Nome e CRM/UF</small><input name="medico_responsavel" maxlength="160"></label>
       </div>
     </fieldset>
 
     <fieldset>
-      <legend>Responsável pelo contato</legend>
+      <legend>Responsável legal (assina o contrato)</legend>
       <div class="campos">
-        <label class="campo">Nome *<input name="responsavel_nome" required maxlength="120" autocomplete="name"></label>
-        <label class="campo">Cargo<input name="responsavel_cargo" maxlength="80" placeholder="Ex.: gerente, recepção"></label>
+        <label class="campo">Nome completo *<input name="responsavel_nome" required maxlength="120" autocomplete="name"></label>
+        <label class="campo">Cargo<input name="responsavel_cargo" maxlength="80" placeholder="Ex.: sócio-administrador, diretor"></label>
         <label class="campo">WhatsApp com DDD *<input name="whatsapp" required inputmode="tel" maxlength="20" autocomplete="tel" placeholder="(65) 99999-9999"></label>
         <label class="campo">Telefone fixo<input name="telefone" inputmode="tel" maxlength="20"></label>
-        <label class="campo lg">E-mail *<small>Para os avisos de encaminhamento e o acesso à plataforma</small><input name="email" type="email" required maxlength="160" autocomplete="email"></label>
+        <label class="campo lg">E-mail *<small>Para os avisos de encaminhamento, o acesso à plataforma e o contrato de credenciamento</small><input name="email" type="email" required maxlength="160" autocomplete="email"></label>
       </div>
     </fieldset>
 
@@ -182,6 +188,13 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(86,183,165,.45);b
       <p class="campo" style="margin:22px 0 0">Exames realizados *</p>
       <div class="ops"><label class="op"><input type="checkbox" name="exames" value="Exame clínico"><span>Exame clínico</span></label><label class="op"><input type="checkbox" name="exames" value="Audiometria"><span>Audiometria</span></label><label class="op"><input type="checkbox" name="exames" value="Acuidade visual"><span>Acuidade visual</span></label><label class="op"><input type="checkbox" name="exames" value="Espirometria"><span>Espirometria</span></label><label class="op"><input type="checkbox" name="exames" value="Eletrocardiograma"><span>Eletrocardiograma</span></label><label class="op"><input type="checkbox" name="exames" value="Eletroencefalograma"><span>Eletroencefalograma</span></label><label class="op"><input type="checkbox" name="exames" value="Raio-X de tórax"><span>Raio-X de tórax</span></label><label class="op"><input type="checkbox" name="exames" value="Hemograma"><span>Hemograma</span></label><label class="op"><input type="checkbox" name="exames" value="Glicemia"><span>Glicemia</span></label><label class="op"><input type="checkbox" name="exames" value="Exame toxicológico"><span>Exame toxicológico</span></label></div>
       <label class="campo" style="margin-top:16px">Outros exames<small>Separe por vírgula</small><input name="outros_exames" maxlength="500" placeholder="Ex.: Raio-X lombossacra, Gama GT, Parasitológico"></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Valores dos exames</legend>
+      <div class="destaque"><b>Informe os valores que a sua clínica cobra.</b> Os valores preenchidos aqui entram no Anexo I do contrato de parceria com a EPJ Engenharia Segurança do Trabalho, que paga os exames dos trabalhadores encaminhados. Os campos são opcionais, mas sem valores o contrato sai sem a tabela de preços e o credenciamento demora mais.</div>
+      <div class="campos precos"><label class="campo preco">Exame clínico ocupacional<small>Anamnese e exame físico</small><span class="rs"><input name="valor_clinico" inputmode="decimal" maxlength="12" placeholder="0,00" autocomplete="off"></span></label><label class="campo preco">Audiometria<span class="rs"><input name="valor_audiometria" inputmode="decimal" maxlength="12" placeholder="0,00" autocomplete="off"></span></label><label class="campo preco">Espirometria<span class="rs"><input name="valor_espirometria" inputmode="decimal" maxlength="12" placeholder="0,00" autocomplete="off"></span></label><label class="campo preco">Acetilcolinesterase<span class="rs"><input name="valor_acetilcolinesterase" inputmode="decimal" maxlength="12" placeholder="0,00" autocomplete="off"></span></label><label class="campo preco">Colinesterase<span class="rs"><input name="valor_colinesterase" inputmode="decimal" maxlength="12" placeholder="0,00" autocomplete="off"></span></label><label class="campo preco">Hemograma completo<span class="rs"><input name="valor_hemograma" inputmode="decimal" maxlength="12" placeholder="0,00" autocomplete="off"></span></label><label class="campo preco">Glicemia<span class="rs"><input name="valor_glicemia" inputmode="decimal" maxlength="12" placeholder="0,00" autocomplete="off"></span></label><label class="campo preco">Acuidade visual<span class="rs"><input name="valor_acuidade" inputmode="decimal" maxlength="12" placeholder="0,00" autocomplete="off"></span></label><label class="campo preco">Eletrocardiograma (ECG)<span class="rs"><input name="valor_ecg" inputmode="decimal" maxlength="12" placeholder="0,00" autocomplete="off"></span></label><label class="campo preco">Eletroencefalograma (EEG)<span class="rs"><input name="valor_eeg" inputmode="decimal" maxlength="12" placeholder="0,00" autocomplete="off"></span></label><label class="campo preco">Teste de Romberg<span class="rs"><input name="valor_romberg" inputmode="decimal" maxlength="12" placeholder="0,00" autocomplete="off"></span></label><label class="campo preco">Avaliação psicossocial<span class="rs"><input name="valor_psicossocial" inputmode="decimal" maxlength="12" placeholder="0,00" autocomplete="off"></span></label><label class="campo preco">Avaliação psicológica<span class="rs"><input name="valor_psicologica" inputmode="decimal" maxlength="12" placeholder="0,00" autocomplete="off"></span></label></div>
+      <label class="campo" style="margin-top:16px">Outros exames e valores<small>Opcional. Ex.: Raio-X de tórax PA: R$ 60,00; Gama GT: R$ 18,00</small><textarea name="valores_obs" rows="3" maxlength="1000"></textarea></label>
     </fieldset>
 
     <fieldset>
@@ -243,7 +256,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(86,183,165,.45);b
         <li><a href="mailto:privacidade@ocupaagenda.com.br">Encarregado de dados (LGPD)<br>privacidade@ocupaagenda.com.br</a></li>
       </ul>
     </div>
-    <p class="fim">© <span id="ano">2026</span> OcupaAgenda. Dados pessoais tratados conforme a LGPD.</p>
+    <p class="fim">© <span id="ano">2026</span> OcupaAgenda. OcupaAgenda é uma marca da EPJ Engenharia Segurança do Trabalho Ltda · CNPJ 57.644.232/0001-08 · Rua Dez, 35, Sala 2, Altos do Coxipó, Cuiabá/MT · CEP 78088-545. Dados pessoais tratados conforme a LGPD.</p>
   </div>
 </footer>
 
@@ -277,6 +290,15 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(86,183,165,.45);b
       if (!f.endereco.value && r.logradouro) { f.endereco.value = r.logradouro + ', '; f.endereco.focus(); }
     } catch {}
   });
+
+  // Valores: formata como 0,00 ao sair do campo
+  f.querySelectorAll('input[name^=valor_]').forEach(i => i.addEventListener('blur', () => {
+    let v = i.value.replace(/[^\d,.]/g, '');
+    if (!v) { i.value = ''; return; }
+    v = v.includes(',') ? v.replace(/\./g, '').replace(',', '.') : v;
+    const n = Number(v);
+    i.value = Number.isFinite(n) && n > 0 ? n.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : '';
+  }));
 
   f.addEventListener('submit', async ev => {
     ev.preventDefault();
